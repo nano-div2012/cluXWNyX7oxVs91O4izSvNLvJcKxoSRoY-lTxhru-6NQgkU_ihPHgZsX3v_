@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "SAVÉRA",
+  "packageName": "com.web2apk.saveraa",
+  "orientation": "portrait",
+  "permissions": [
+    "file_manager",
+    "wake_lock"
+  ]
 }
